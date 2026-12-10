@@ -57,5 +57,5 @@ python main.py
 ```
 
 `main.py` prints each step, shows the results table, then opens the confusion matrices and the ROC plot (close each window to continue). Tuning for k and tree depth is turned off by default to save time. Set `RUN_TUNING = True` in `main.py` to re-run it.
-
-<!--README.md was mostly written by Claude, but completely read through and checked for accurate information/conclusions.-->
+## Note
+# README.md was mostly written by Claude, but completely read through and checked for accurate information/conclusions.
